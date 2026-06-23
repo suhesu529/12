@@ -1,0 +1,16 @@
+build
+mx.scratch
+!.settings
+# 编译中间文件（散落在各目录的可能产物）
+*.o
+*.d
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+# 缓存/临时文件
+*.swp
+*~
+*.orig
+*.bak
